@@ -1,0 +1,14 @@
+{
+    "weatherStation": 
+        [
+            {
+                "title": "Weather Station",
+                "src": "assets/weather-station.jpg",
+                "alt": "Weather Station"
+            },
+            {
+                
+            }
+        ]
+
+}
