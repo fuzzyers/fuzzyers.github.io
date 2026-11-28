@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jackson Williamson - Portfolio</title>
     <link rel="stylesheet" href="index.css">
+    <script src="projects.js" defer></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Merienda:wght@300..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=keyboard_double_arrow_down,more_up">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=keyboard_double_arrow_down,more_up,arrow_back,arrow_forward,chevron_left,chevron_right,arrow_outward">
+
 </head>
 <body>
     <header>
@@ -112,6 +114,214 @@
             </div>
         </div>
     </section>
+
+
+    <section class="projects" id="projects">
+
+        <!-- Section heading -->
+        <div class="projects-header">
+            <div>
+                <span>02 / SELECTED WORK</span>
+                <h2>Things I've built.</h2>
+            </div>
+            <p>
+                A selection of projects exploring software,
+                hardware and everything in between.
+            </p>
+        </div>
+
+        <!-- Carousel -->
+        <div class="project-carousel">
+
+            <!-- Project 01 -->
+            <article class="project-slide active">
+
+                <div class="project-info">
+                    <span class="project-number">01 / 03</span>
+
+                    <h3>Cloudy with a Chance of LoRa</h3>
+
+                    <span class="project-category">
+                        EMBEDDED SYSTEMS / IoT / WEB DEVELOPMENT
+                    </span>
+
+                    <p>
+                        A connected weather monitoring system built
+                        using LoRa communication, ESP32 hardware and
+                        a custom web application.
+                    </p>
+
+                    <p>
+                        I contributed to hardware selection and
+                        integration, developed the backend API and
+                        built the frontend for visualising collected
+                        weather data.
+                    </p>
+
+                    <div class="project-technologies">
+                        <span>ESP32</span>
+                        <span>LoRa</span>
+                        <span>Next.js</span>
+                        <span>PostgreSQL</span>
+                        <span>Node.js</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        Explore Project
+                        <span class="material-symbols-outlined">
+                            arrow_outward
+                        </span>
+                    </a>
+                </div>
+
+                <div class="project-visual">
+                    <img
+                        src="images/weather-station.jpg"
+                        alt="Cloudy with a Chance of LoRa weather station"
+                    >
+                </div>
+
+            </article>
+
+
+            <!-- Project 02 -->
+            <article class="project-slide">
+
+                <div class="project-info">
+                    <span class="project-number">02 / 03</span>
+
+                    <h3>Droid Controller</h3>
+
+                    <span class="project-category">
+                        ROBOTICS / PYTHON / COMPUTER VISION
+                    </span>
+
+                    <p>
+                        An experimental robotics project combining
+                        Raspberry Pi, Arduino and custom software
+                        to control an interactive droid.
+                    </p>
+
+                    <p>
+                        I worked across the software and hardware,
+                        integrating servos, motors, sensors and
+                        computer vision to create an interactive
+                        robotic system.
+                    </p>
+
+                    <div class="project-technologies">
+                        <span>Python</span>
+                        <span>Arduino</span>
+                        <span>Raspberry Pi</span>
+                        <span>PyTorch</span>
+                        <span>Electronics</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        Explore Project
+                        <span class="material-symbols-outlined">
+                            arrow_outward
+                        </span>
+                    </a>
+                </div>
+
+                <div class="project-visual">
+                    <img
+                        src="images/droid-controller.jpg"
+                        alt="Custom Raspberry Pi and Arduino droid project"
+                    >
+                </div>
+
+            </article>
+
+
+            <!-- Project 03 -->
+            <article class="project-slide">
+
+                <div class="project-info">
+                    <span class="project-number">03 / 03</span>
+
+                    <h3>Rainy Arcade</h3>
+
+                    <span class="project-category">
+                        WEB DEVELOPMENT / HARDWARE / INTERACTIVE DESIGN
+                    </span>
+
+                    <p>
+                        A custom arcade project combining a web-based
+                        interface, backend game management and
+                        physical arcade hardware.
+                    </p>
+
+                    <p>
+                        I developed the React frontend and Express
+                        backend, connecting the software experience
+                        with the physical arcade cabinet.
+                    </p>
+
+                    <div class="project-technologies">
+                        <span>React</span>
+                        <span>Express</span>
+                        <span>Node.js</span>
+                        <span>Arduino</span>
+                        <span>3D Modelling</span>
+                    </div>
+
+                    <a href="#" class="project-link">
+                        Explore Project
+                        <span class="material-symbols-outlined">
+                            arrow_outward
+                        </span>
+                    </a>
+                </div>
+
+                <div class="project-visual">
+                    <img
+                        src="images/rainy-arcade.jpg"
+                        alt="Rainy Arcade custom arcade cabinet project"
+                    >
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- Carousel navigation -->
+        <div class="project-navigation">
+
+            <div class="project-progress">
+                <button class="project-dot active"
+                        aria-label="Show project 1"
+                        aria-current="true"></button>
+
+                <button class="project-dot"
+                        aria-label="Show project 2"></button>
+
+                <button class="project-dot"
+                        aria-label="Show project 3"></button>
+            </div>
+
+            <div class="project-arrows">
+                <button class="project-arrow project-prev"
+                        aria-label="Previous project">
+                    <span class="material-symbols-outlined">
+                        arrow_back
+                    </span>
+                </button>
+
+                <button class="project-arrow project-next"
+                        aria-label="Next project">
+                    <span class="material-symbols-outlined">
+                        arrow_forward
+                    </span>
+                </button>
+            </div>
+
+        </div>
+
+    </section>
+
 
     <section class="technical-capabilities">
         <div class="technical-header">
