@@ -13,8 +13,8 @@
 
     /* Typography */
     --primary-font-family: 'Roboto', sans-serif;
-    --secondary-font-family: 'Merienda', cursive;
-    --third-font-family: 'Trebuchet MS', sans-serif;
+    --secondary-font-family: 'Courier New', Serif;
+    --third-font-family: 'Gabriola', Serif;
 
     --weight-regular: 400;
     --weight-medium: 500;
@@ -155,7 +155,7 @@ nav ul li:last-child a:hover {
 .hero-body-text > div:last-child p:nth-child(2),
 .hero-body-text > div:last-child p:nth-child(3) {
     font-family: var(--third-font-family);
-    font-size: 1.1rem;
+    font-size: 1.5rem;
 }
 
 
