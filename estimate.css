@@ -1,0 +1,407 @@
+
+/* ========================================
+   PRICING PAGE
+======================================== */
+
+.pricing-hero {
+    padding: 140px 4vw 120px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.section-label {
+    display: block;
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    color: var(--muted-color);
+}
+
+.pricing-hero h1 {
+    font-size: clamp(3.5rem, 8vw, 8rem);
+    line-height: 0.95;
+    font-weight: var(--weight-medium);
+    margin: 40px 0;
+}
+
+.pricing-hero p {
+    max-width: 550px;
+    color: var(--muted-color);
+    line-height: 1.8;
+}
+
+.pricing-hero-link,
+.package-link,
+.special-project-link,
+.pricing-contact-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--primary-color);
+    text-decoration: none;
+    border-bottom: 1px solid var(--primary-color);
+    padding-bottom: 8px;
+    margin-top: 35px;
+    transition: color 0.2s ease;
+}
+
+.pricing-hero-link:hover,
+.package-link:hover {
+    color: var(--muted-color);
+}
+
+
+/* ========================================
+   SECTION HEADINGS
+======================================== */
+
+.pricing-section-heading {
+    margin-bottom: 55px;
+}
+
+.pricing-section-heading h2,
+.pricing-notes h2 {
+    font-size: clamp(2.2rem, 4vw, 4rem);
+    font-weight: var(--weight-medium);
+    margin: 20px 0;
+}
+
+.pricing-section-heading p {
+    max-width: 550px;
+    color: var(--muted-color);
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   PACKAGES
+======================================== */
+
+.pricing-packages {
+    padding: 120px 4vw;
+}
+
+.package-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.package-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 35px;
+    border: 1px solid var(--border-color);
+    min-height: 550px;
+}
+
+.package-number {
+    font-size: 0.8rem;
+    color: var(--muted-color);
+}
+
+.package-card h3 {
+    font-size: 1.7rem;
+    font-weight: var(--weight-medium);
+    margin-top: 45px;
+}
+
+.package-description {
+    color: var(--muted-color);
+    line-height: 1.7;
+    margin-top: 15px;
+    min-height: 80px;
+}
+
+.package-price {
+    margin: 35px 0;
+}
+
+.package-price span {
+    font-size: 0.8rem;
+    color: var(--muted-color);
+}
+
+.package-price h4 {
+    font-size: 2rem;
+    font-weight: var(--weight-medium);
+    margin-top: 5px;
+}
+
+.package-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.package-card li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.9rem;
+}
+
+.package-link {
+    margin-top: auto;
+    padding-top: 35px;
+    width: fit-content;
+}
+
+.featured-package {
+    background: var(--primary-color);
+    color: var(--secondary-color);
+    border-color: var(--primary-color);
+}
+
+.featured-package .package-description,
+.featured-package .package-number,
+.featured-package .package-price span {
+    color: #aaa;
+}
+
+.featured-package li {
+    border-color: #444;
+}
+
+.featured-package .package-link {
+    color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.package-tag {
+    position: absolute;
+    top: 35px;
+    right: 35px;
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    color: var(--accent-color);
+}
+
+
+/* ========================================
+   INDIVIDUAL SERVICES
+======================================== */
+
+.individual-services {
+    padding: 120px 4vw;
+    background: #f5f5f5;
+}
+
+.service-list {
+    border-top: 1px solid var(--border-color);
+}
+
+.service-item {
+    display: grid;
+    grid-template-columns: 50px 1.1fr 1.2fr 120px;
+    align-items: center;
+    gap: 25px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.service-item > span {
+    font-size: 0.8rem;
+    color: var(--muted-color);
+}
+
+.service-item h3 {
+    font-size: 1.1rem;
+    font-weight: var(--weight-medium);
+}
+
+.service-item p {
+    color: var(--muted-color);
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.service-item strong {
+    text-align: right;
+    font-size: 0.9rem;
+    font-weight: var(--weight-medium);
+}
+
+
+/* ========================================
+   SPECIAL PROJECTS
+======================================== */
+
+.special-projects {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 10%;
+    align-items: center;
+    padding: 120px 4vw;
+    background: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.special-project-content h2 {
+    font-size: clamp(2.5rem, 5vw, 5rem);
+    line-height: 1;
+    font-weight: var(--weight-medium);
+    margin: 35px 0;
+}
+
+.special-project-content p {
+    color: #aaa;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+.special-project-link {
+    color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.special-project-link:hover {
+    color: var(--accent-color);
+}
+
+.special-project-label {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-left: 1px solid #444;
+    padding-left: 35px;
+}
+
+.special-project-label span {
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    color: var(--muted-color);
+}
+
+
+/* ========================================
+   PRICING NOTES
+======================================== */
+
+.pricing-notes {
+    padding: 120px 4vw;
+}
+
+.pricing-note-list {
+    max-width: 750px;
+    margin-top: 50px;
+    border-top: 1px solid var(--border-color);
+}
+
+.pricing-note-list p {
+    padding: 22px 0;
+    border-bottom: 1px solid var(--border-color);
+    line-height: 1.6;
+    color: var(--muted-color);
+}
+
+
+/* ========================================
+   CONTACT CTA
+======================================== */
+
+.pricing-contact {
+    padding: 120px 4vw;
+    background: var(--accent-color);
+}
+
+.pricing-contact h2 {
+    font-size: clamp(3.5rem, 8vw, 8rem);
+    line-height: 0.95;
+    font-weight: var(--weight-medium);
+    margin: 40px 0 25px;
+}
+
+.pricing-contact p {
+    max-width: 450px;
+    line-height: 1.8;
+}
+
+.pricing-contact-link {
+    border-color: var(--primary-color);
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .package-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .package-card:last-child {
+        grid-column: span 2;
+    }
+
+    .service-item {
+        grid-template-columns: 40px 1fr 120px;
+    }
+
+    .service-item p {
+        grid-column: 2;
+    }
+
+    .service-item strong {
+        grid-column: 3;
+        grid-row: 1 / span 2;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .pricing-hero {
+        padding: 100px 5vw 80px;
+    }
+
+    .pricing-packages,
+    .individual-services,
+    .pricing-notes {
+        padding: 80px 5vw;
+    }
+
+    .package-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .package-card:last-child {
+        grid-column: auto;
+    }
+
+    .package-card {
+        min-height: auto;
+        padding: 28px;
+    }
+
+    .service-item {
+        grid-template-columns: 30px 1fr;
+        gap: 12px;
+    }
+
+    .service-item p {
+        grid-column: 2;
+    }
+
+    .service-item strong {
+        grid-column: 2;
+        grid-row: auto;
+        text-align: left;
+    }
+
+    .special-projects {
+        grid-template-columns: 1fr;
+        padding: 80px 5vw;
+        gap: 50px;
+    }
+
+    .special-project-label {
+        padding-left: 20px;
+    }
+
+    .pricing-contact {
+        padding: 80px 5vw;
+    }
+
+}
