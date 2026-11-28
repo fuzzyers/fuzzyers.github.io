@@ -100,7 +100,6 @@ nav ul li:last-child a:hover {
     background-color: #444444;
 }
 
-
 /* =========================================
    3. HERO SECTION
 ========================================= */
@@ -112,7 +111,6 @@ nav ul li:last-child a:hover {
 
 .hero-header-text {
     font-family: var(--primary-font-family);
-    font-weight: var(--weight-bold);
     margin-bottom: 30px;
 }
 
@@ -157,7 +155,6 @@ nav ul li:last-child a:hover {
     font-family: var(--third-font-family);
     font-size: 1.5rem;
 }
-
 
 /* Hero buttons */
 

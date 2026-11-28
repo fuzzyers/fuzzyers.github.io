@@ -16,7 +16,7 @@
 }
 
 .pricing-hero h1 {
-    font-size: clamp(3.5rem, 8vw, 8rem);
+    font-size: clamp(3rem, 8vw, 8rem);
     line-height: 0.95;
     font-weight: var(--weight-medium);
     margin: 40px 0;
