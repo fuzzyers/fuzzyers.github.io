@@ -294,6 +294,14 @@ nav ul li:last-child a:hover {
     color: var(--muted-color);
 }
 
+.technical-content > div:hover > span {
+    color: var(--accent-color);
+    cursor: pointer;
+}
+
+.technical-content > div:hover {
+    cursor: pointer;
+}
 
 /* =========================================
    5. SERVICES / EXPERTISE
@@ -327,7 +335,7 @@ nav ul li:last-child a:hover {
 }
 
 .services-body-text > div:hover > span {
-    color: var(--primary-color);
+    color: var(--accent-color);
 }
 
 .services-body-text > div > h3 {
@@ -637,6 +645,11 @@ nav ul li:last-child a:hover {
     color: var(--muted-color);
 }
 
+.project-technologies > span:hover {
+    background-color: var(--accent-color);
+    cursor: pointer;
+}
+
 
 /* Project link */
 
@@ -697,6 +710,10 @@ nav ul li:last-child a:hover {
     margin-top: 35px;
     padding-top: 20px;
     border-top: 1px solid var(--border-color);
+}
+
+.project-dot:hover {
+    background-color: var(--accent-color);
 }
 
 .project-progress {

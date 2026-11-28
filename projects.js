@@ -122,3 +122,12 @@ nextImageChevronCabinet.addEventListener("click", () => {
 
 
 loadProjects();
+
+const exploreButton = document.querySelector("#explore-work");
+const projectsSection = document.querySelector("#projects");
+
+exploreButton.addEventListener("click", () => {
+    projectsSection.scrollIntoView({
+        behavior: "smooth"
+    });
+});
