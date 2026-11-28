@@ -1,0 +1,36 @@
+{
+    "weatherStation": 
+        [
+            {
+                "title": "Weather Station Mounted On Roof",
+                "src": "assets\\weather-station\\Mounted Weather Station 1.jpg",
+                "alt": "Weather Station Mounted On Roof Image 1"
+            },
+            {
+                "title": "Weather Station Mounted On Roof",
+                "src": "assets\\weather-station\\Mounted Weather Station 2.jpg",
+                "alt": "Weather Station Mounted On Roof Image 2"
+            },
+            {
+                "title": "Weather Station Mounted On Roof",
+                "src": "assets\\weather-station\\Mounted Weather Station 3.jpg",
+                "alt": "Weather Station Mounted On Roof Image 3"
+            },
+            {
+                "title": "Me Soldering The Weather Station C02 Sensor",
+                "src": "assets\\weather-station\\me soldering closer.jpg",
+                "alt": "Weather Station"
+            },
+            {
+                "title": "Weather Station From The ground",
+                "src": "assets\\weather-station\\Weather Station On the Roof.jpg",
+                "alt": "Weather Station View From The Ground"
+            },
+            {
+                "title": "Weather Station Web Temperature and Graphs Week",
+                "src": "assets\\weather-station\\Screenshot 2024-10-02 at 2.48.11 PM.png",
+                "alt": "Weather Station Web Temperature and Graph Last 7 days"
+            }
+        ]
+
+}
