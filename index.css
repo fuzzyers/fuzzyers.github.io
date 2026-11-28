@@ -824,6 +824,223 @@ nav ul li:last-child a:hover {
     font-size: 28px;
 }
 
+
+
+.about-section {
+    padding: var(--section-padding);
+}
+
+.section-heading {
+    margin-bottom: 60px;
+}
+
+.section-heading span {
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    color: var(--muted-color);
+}
+
+.section-heading h2 {
+    font-size: clamp(2.5rem, 5vw, 5rem);
+    font-weight: var(--weight-medium);
+    margin-top: 15px;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 8%;
+    align-items: center;
+}
+
+.about-text h3 {
+    font-size: clamp(1.5rem, 2.5vw, 2.2rem);
+    margin-bottom: 25px;
+}
+
+.about-text p {
+    color: var(--muted-color);
+    line-height: 1.8;
+    margin-bottom: 20px;
+    max-width: 650px;
+}
+
+.about-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+@media (max-width: 768px) {
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .about-image {
+        max-width: 500px;
+    }
+}
+
+
+
+.contact-section {
+    padding: 120px 4vw 60px;
+    background: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.contact-heading span {
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    color: var(--muted-color);
+}
+
+.contact-heading h2 {
+    font-size: clamp(3.5rem, 8vw, 8rem);
+    line-height: 0.95;
+    font-weight: var(--weight-medium);
+    margin: 40px 0 25px;
+}
+
+.contact-heading p {
+    max-width: 450px;
+    color: #aaa;
+    line-height: 1.7;
+}
+
+.contact-main {
+    margin-top: 100px;
+    padding-bottom: 35px;
+    border-bottom: 1px solid #444;
+}
+
+.contact-email {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+    color: var(--secondary-color);
+    font-size: clamp(1.2rem, 3vw, 2.5rem);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.contact-email:hover {
+    color: var(--accent-color);
+}
+
+.contact-email span {
+    font-size: 1.5rem;
+}
+
+.contact-links {
+    display: flex;
+    gap: 35px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--secondary-color);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.contact-links a:hover {
+    color: var(--accent-color);
+}
+
+.contact-links span {
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    .contact-section {
+        padding-top: 80px;
+    }
+
+    .contact-main {
+        margin-top: 65px;
+    }
+
+    .contact-links {
+        gap: 25px;
+    }
+}
+
+
+.site-footer {
+    padding: 50px 4vw 25px;
+    background: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 50px;
+}
+
+.footer-brand a {
+    color: var(--secondary-color);
+    font-size: 1.4rem;
+    font-weight: var(--weight-bold);
+    text-decoration: none;
+}
+
+.footer-brand span {
+    color: var(--muted-color);
+    font-size: 0.85rem;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-top: 25px;
+    border-top: 1px solid #444;
+}
+
+.footer-bottom p {
+    color: var(--muted-color);
+    font-size: 0.8rem;
+}
+
+.back-to-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--secondary-color);
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.back-to-top:hover {
+    color: var(--accent-color);
+}
+
+@media (max-width: 600px) {
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
 /* =========================================
    8. PROJECTS RESPONSIVE DESIGN
 ========================================= */

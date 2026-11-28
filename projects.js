@@ -45,10 +45,16 @@ dots.forEach((dot, index) => {
 showSlide(0);
 
 const imageData = [];
-let index = 0;
+let indexWeather = 0;
+let indexDroid = 0;
+let indexCabinet = 0;
 
-const previousImageChevron = document.querySelector(".media-previous");
-const nextImageChevron = document.querySelector(".media-next");
+const previousImageChevronWeather = document.querySelector(".media-previous-weather");
+const nextImageChevronWeather = document.querySelector(".media-next-weather");
+const previousImageChevronDroid = document.querySelector(".media-previous-droid");
+const nextImageChevronDroid = document.querySelector(".media-next-droid");
+const previousImageChevronCabinet = document.querySelector(".media-previous-cabinet");
+const nextImageChevronCabinet = document.querySelector(".media-next-cabinet");
 
 const loadProjects = async () => {
     const response = await fetch("carousel.json");
@@ -60,37 +66,58 @@ const loadProjects = async () => {
 
     const projects = await response.json();
     
-    imageData.push(...projects.weatherStation);
+    imageData.push([projects.weatherStation, projects.droid, projects.cabinet]);
 
-    console.log("Loaded projects:", projects.weatherStation);
+    console.log("Image data loaded:", imageData[0]);
 }
 
-const showImage = (index) => {
-    const imageContainer = document.querySelector(".project-visual");
-    const imageElement = imageContainer.querySelector("img, video");
+const showImage = (index, imageDataIndex) => {
+    const imageContainer = document.querySelectorAll(".project-visual");
+    const imageElement = imageContainer[imageDataIndex].querySelector("img, video");
 
-    if (imageData.length === 0) {
+    if (imageData[0][imageDataIndex].length === 0) {
         console.warn("No image data available.");
         return;
     }
 
-    if (index < 0 || index >= imageData.length) {
+    if (index < 0 || index >= imageData[0][imageDataIndex].length) {
         console.warn("Index out of bounds:", index);
         return;
     }
 
-    imageElement.src = imageData[index].src;
-    imageElement.alt = imageData[index].alt;
+    console.log(imageContainer)
+    imageElement.src = imageData[0][imageDataIndex][index].src;
+    imageElement.alt = imageData[0][imageDataIndex][index].alt;
 }
 
-previousImageChevron.addEventListener("click", () => {
-    index = (index - 1 + imageData.length) % imageData.length;
-    showImage(index);
+previousImageChevronWeather.addEventListener("click", () => {
+    indexWeather = (indexWeather - 1 + imageData[0][0].length) % imageData[0][0].length;
+    showImage(indexWeather, 0);
 });
 
-nextImageChevron.addEventListener("click", () => {
-    index = (index + 1) % imageData.length;
-    showImage(index);
+nextImageChevronWeather.addEventListener("click", () => {
+    indexWeather = (indexWeather + 1) % imageData[0][0].length;
+    showImage(indexWeather, 0);
+});
+
+previousImageChevronDroid.addEventListener("click", () => {
+    indexDroid = (indexDroid - 1 + imageData[0][1].length) % imageData[0][1].length;
+    showImage(indexDroid, 1);
+});
+
+nextImageChevronDroid.addEventListener("click", () => {
+    indexDroid = (indexDroid + 1) % imageData[0][1].length;
+    showImage(indexDroid, 1);
+});
+
+previousImageChevronCabinet.addEventListener("click", () => {
+    indexCabinet = (indexCabinet - 1 + imageData[0][2].length) % imageData[0][2].length;
+    showImage(indexCabinet, 2);
+});
+
+nextImageChevronCabinet.addEventListener("click", () => {
+    indexCabinet = (indexCabinet + 1) % imageData[0][2].length;
+    showImage(indexCabinet, 2);
 });
 
 

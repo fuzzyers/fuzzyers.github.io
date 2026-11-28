@@ -31,6 +31,68 @@
                 "src": "assets\\weather-station\\Screenshot 2024-10-02 at 2.48.11 PM.png",
                 "alt": "Weather Station Web Temperature and Graph Last 7 days"
             }
-        ]
+        ],
 
+    "droid": 
+        [
+            {
+                "title": "Arduino",
+                "src": "assets\\droid\\1719391815629.jpg",
+                "alt": "Arduino"
+            },
+            {
+                "title": "Arduino Conected to Ultrasonic Sensor and Speaker",
+                "src": "assets\\droid\\1719391815665.jpg",
+                "alt": "Arduino Connected to Ultrasonic Sensor and Speaker"
+            },
+            {
+                "title": "Depth Preception Plot",
+                "src": "assets\\droid\\depthplotSeg3.jpg",
+                "alt": "Depth Preception Plot designed to allow the robot to understand where the closest object is in the room and how far away it is"
+            },
+            {
+                "title": "Detection Photo",
+                "src": "assets\\droid\\testing on raspberry pi.jpg",
+                "alt": "Detection Photo of the robot detecting me and my face and knowing i am there"
+            },
+            {
+                "title": "Object Detection Understanding",
+                "src": "assets\\droid\\processed.jpg",
+                "alt": "Photo of it recognizing a bottle"
+            },
+            {
+                "title": "Pathfinding Whiteboard Planning",
+                "src": "assets\\droid\\WhiteBoard Pathfinding Idea.jpg",
+                "alt": "Pathfinding Whiteboard Planning"
+            }
+        ],
+
+    "cabinet": 
+        [
+            {
+                "title": "Arcade Demo Cabinet",
+                "src": "assets\\cabinet\\Snapchat-1909476401.jpg",
+                "alt": "Arcade Demo Cabinet"
+            },
+            {
+                "title": "Cabinet 3D Model By me",
+                "src": "assets\\cabinet\\cabinet.png",
+                "alt": "Cabinet 3D Model By me"
+            },
+            {
+                "title": "Cabinet Construction Drawing",
+                "src": "assets\\cabinet\\drawing.png",
+                "alt": "Cabinet Construction Drawing"
+            },
+            {
+                "title": "Arcade ScraeKrow Game Focused On",
+                "src": "assets\\cabinet\\scare.jpeg",
+                "alt": "Arcade Machine Home Screen With ScaredKrow Game focused on."
+            },
+            {
+                "title": "Assembled Cabinet No Joystick",
+                "src": "assets\\cabinet\\finished_Cabinet.jpg",
+                "alt": "Assembled Cabinet No Joystick"
+            }
+        ]
 }
