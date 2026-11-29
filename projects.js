@@ -131,3 +131,9 @@ exploreButton.addEventListener("click", () => {
         behavior: "smooth"
     });
 });
+
+const getEstimateButton = document.querySelector("#get-estimate")
+
+getEstimateButton.addEventListener("click", () => {
+    window.location.href="/estimate.html"
+})
