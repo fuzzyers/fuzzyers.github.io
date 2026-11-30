@@ -405,3 +405,106 @@
     }
 
 }
+
+.service-pricing {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    margin-top: 18px;
+}
+
+.original-price {
+    color: #888;
+    font-size: 0.9rem;
+    text-decoration: line-through;
+    text-decoration-thickness: 1.5px;
+}
+
+.discount-price {
+    color: #208AEF;
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.discount-price small {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.saving-label {
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 4px;
+    background: rgba(32, 138, 239, 0.1);
+    color: #208AEF;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+
+.founding-banner {
+    background: #a83232;
+    color: white;
+    padding: 55px 8%;
+    position: relative;
+    overflow: hidden;
+}
+
+.founding-banner-content {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.founding-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.founding-label .material-symbols-outlined {
+    font-size: 20px;
+}
+
+.founding-banner h2 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    margin: 0 0 8px;
+}
+
+.founding-banner h3 {
+    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+    font-weight: 500;
+    margin: 0 0 22px;
+}
+
+.founding-banner p {
+    max-width: 750px;
+    line-height: 1.8;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 14px;
+}
+
+.founding-banner strong {
+    display: block;
+    margin-top: 22px;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+}
+
+@media (max-width: 600px) {
+    .founding-banner {
+        padding: 40px 6%;
+    }
+
+    .founding-banner h2 {
+        font-size: 2.3rem;
+    }
+}
