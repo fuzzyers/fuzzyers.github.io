@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Clutha Technology Studio | Web Development & Custom Software in the Clutha District</title>
+    <link rel="icon" type="image/png" href="assets/color-icon.png">
 
     <meta
         name="description"
@@ -76,19 +77,28 @@
 </head>
 
 <body>
-    <header>
+    <nav class="main-nav">
+        <a href="index.html" class="nav-brand">
+            Clutha Technology Studio
+        </a>
 
-    </header>
+        <button class="menu-toggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-    <nav>
-        <a href="index.html">Clutha Technology Studio</a>
-        <ul>
+        <ul id="nav-links" class="nav-links">
             <li><a href="#projects">Work</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="estimate.html">Estimate</a></li>
             <li><a href="#contact">Let's Talk</a></li>
         </ul>
     </nav>
+
 
     <section class="hero">
         <div class="hero-header-text">
