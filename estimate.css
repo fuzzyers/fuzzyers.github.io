@@ -191,7 +191,7 @@
 
 .service-item {
     display: grid;
-    grid-template-columns: 50px 1.1fr 1.2fr 120px;
+    grid-template-columns: 50px 1.1fr 1.2fr 160px;
     align-items: center;
     gap: 25px;
     padding: 25px 0;
@@ -214,10 +214,12 @@
     line-height: 1.5;
 }
 
-.service-item strong {
-    text-align: right;
-    font-size: 0.9rem;
-    font-weight: var(--weight-medium);
+.service-pricing {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    margin-top: 0;
 }
 
 
@@ -322,97 +324,8 @@
 
 
 /* ========================================
-   RESPONSIVE
+   FOUNDING CLIENT PRICING
 ======================================== */
-
-@media (max-width: 1000px) {
-
-    .package-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .package-card:last-child {
-        grid-column: span 2;
-    }
-
-    .service-item {
-        grid-template-columns: 40px 1fr 120px;
-    }
-
-    .service-item p {
-        grid-column: 2;
-    }
-
-    .service-item strong {
-        grid-column: 3;
-        grid-row: 1 / span 2;
-    }
-
-}
-
-@media (max-width: 700px) {
-
-    .pricing-hero {
-        padding: 100px 5vw 80px;
-    }
-
-    .pricing-packages,
-    .individual-services,
-    .pricing-notes {
-        padding: 80px 5vw;
-    }
-
-    .package-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .package-card:last-child {
-        grid-column: auto;
-    }
-
-    .package-card {
-        min-height: auto;
-        padding: 28px;
-    }
-
-    .service-item {
-        grid-template-columns: 30px 1fr;
-        gap: 12px;
-    }
-
-    .service-item p {
-        grid-column: 2;
-    }
-
-    .service-item strong {
-        grid-column: 2;
-        grid-row: auto;
-        text-align: left;
-    }
-
-    .special-projects {
-        grid-template-columns: 1fr;
-        padding: 80px 5vw;
-        gap: 50px;
-    }
-
-    .special-project-label {
-        padding-left: 20px;
-    }
-
-    .pricing-contact {
-        padding: 80px 5vw;
-    }
-
-}
-
-.service-pricing {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 5px;
-    margin-top: 18px;
-}
 
 .original-price {
     color: #888;
@@ -443,6 +356,10 @@
     font-weight: 600;
 }
 
+
+/* ========================================
+   FOUNDING CLIENT BANNER
+======================================== */
 
 .founding-banner {
     background: #a83232;
@@ -499,40 +416,47 @@
     letter-spacing: 0.3px;
 }
 
-@media (max-width: 600px) {
-    .founding-banner {
-        padding: 40px 6%;
-    }
 
-    .founding-banner h2 {
-        font-size: 2.3rem;
-    }
-}
+/* ========================================
+   NAVIGATION
+======================================== */
+
+
+/* ========================================
+   NAVIGATION
+======================================== */
 
 .main-navigation {
+    position: relative;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 15px 4vw;
-    position: relative;
+    width: 100%;
+    padding: 15px var(--margin-left);
+    z-index: 100;
 }
 
 .nav-brand {
-    color: var(--primary-color);
-    text-decoration: none;
-    font-weight: var(--weight-medium);
+    white-space: nowrap;
     font-size: 1.1rem;
+    font-weight: var(--weight-medium);
+    text-decoration: none;
+    color: var(--primary-color);
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 30px;
+    justify-content: flex-end;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
 
 .nav-links a {
-    color: var(--primary-color);
     text-decoration: none;
+    color: var(--primary-color);
     font-weight: var(--weight-medium);
 }
 
@@ -541,26 +465,160 @@
     text-underline-offset: 6px;
 }
 
+.nav-links li:last-child a {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+
+/* ========================================
+   HAMBURGER BUTTON
+======================================== */
+
 .menu-toggle {
     display: none;
-    background: none;
-    border: none;
-    color: var(--primary-color);
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
     cursor: pointer;
-    padding: 5px;
 }
 
-.menu-toggle .material-symbols-outlined {
-    font-size: 30px;
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: var(--primary-color);
+    transition: transform 0.25s ease, opacity 0.25s ease;
 }
+
+
+/* ========================================
+   MOBILE NAVIGATION
+======================================== */
 
 @media (max-width: 768px) {
+
     .main-navigation {
         flex-wrap: wrap;
     }
 
     .menu-toggle {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        padding: 10px var(--margin-left) 20px;
+        background: var(--secondary-color);
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
         display: block;
+        padding: 15px 0;
+    }
+
+    .nav-links li:last-child a {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 12px 20px;
+    }
+}
+
+
+/* ========================================
+   HAMBURGER MENU
+======================================== */
+
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: var(--primary-color);
+    transform: none;
+    opacity: 1;
+    transition: none;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex;
+    }
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .package-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .package-card:last-child {
+        grid-column: span 2;
+    }
+
+    .service-item {
+        grid-template-columns: 40px 1fr 160px;
+    }
+
+    .service-item p {
+        grid-column: 2;
+    }
+
+    .service-pricing {
+        grid-column: 3;
+        grid-row: 1 / span 2;
+    }
+
+}
+
+
+@media (max-width: 768px) {
+
+    /* Navigation */
+
+    .menu-toggle {
+        display: flex;
     }
 
     .nav-links {
@@ -586,4 +644,75 @@
         width: 100%;
         padding: 12px 0;
     }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .pricing-hero {
+        padding: 100px 5vw 80px;
+    }
+
+    .pricing-packages,
+    .individual-services,
+    .pricing-notes {
+        padding: 80px 5vw;
+    }
+
+    .package-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .package-card:last-child {
+        grid-column: auto;
+    }
+
+    .package-card {
+        min-height: auto;
+        padding: 28px;
+    }
+
+    .service-item {
+        grid-template-columns: 30px 1fr;
+        gap: 12px;
+    }
+
+    .service-item p {
+        grid-column: 2;
+    }
+
+    .service-pricing {
+        grid-column: 2;
+        grid-row: auto;
+        margin-top: 10px;
+    }
+
+    .special-projects {
+        grid-template-columns: 1fr;
+        padding: 80px 5vw;
+        gap: 50px;
+    }
+
+    .special-project-label {
+        padding-left: 20px;
+    }
+
+    .pricing-contact {
+        padding: 80px 5vw;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .founding-banner {
+        padding: 40px 6%;
+    }
+
+    .founding-banner h2 {
+        font-size: 2.3rem;
+    }
+
 }

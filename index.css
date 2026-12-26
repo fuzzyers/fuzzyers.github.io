@@ -1150,7 +1150,6 @@ nav ul li:last-child a:hover {
 
     nav {
         align-items: flex-start;
-        flex-direction: column;
     }
 
     nav ul {
